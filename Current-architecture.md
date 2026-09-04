@@ -122,3 +122,78 @@ What happens after Bucket 0 succeeds?
 What happens if Bucket 0 fails?
 Why can PUSH be retried without MAKE?
 Where do Terraform and Ansible fit into this architecture?
+
+
+
+
+=======================
+
+Your actual hierarchy is now clearer
+                         Jenkins Job DSL
+                              │
+                              ▼
+                  00-DEPLOYMENT-JOBS
+                              │
+             ┌────────────────┼────────────────┐
+             │                │                │
+           buyer              s4              gb
+             │                │                │
+       ┌─────┴─────┐    ┌─────┴─────┐    ┌─────┴─────┐
+       ▼           ▼    ▼           ▼    ▼           ▼
+    multi-       production      multi- production  ...
+    service      deployment      service deployment
+       │              │             │          │
+       ▼              ▼             ▼          ▼
+   jf/multi-       Jenkinsfile   jf/multi-  Jenkinsfile
+   service-deploy                service-
+                                 deploy
+
+
+entire system now looks like this:
+
+                    GIT
+                     │
+                     ▼
+             apollo-jenkins
+                     │
+                     ▼
+              Job DSL Script
+                     │
+              reads products.cfg
+                     │
+              runs get_services.pl
+                     │
+                     ▼
+          GENERATES JENKINS JOBS
+                     │
+        ┌────────────┴────────────┐
+        │                         │
+        ▼                         ▼
+ Multi-Service Job       Production Deployment Job
+        │                         │
+        ▼                         ▼
+jf/multi-service-deploy        Jenkinsfile
+                                  │
+                                  ▼
+                              Parameters
+                                  │
+                                  ▼
+                            Deployment scripts
+                                  │
+                     ┌────────────┴────────────┐
+                     ▼                         ▼
+                    MAKE                      PUSH
+                     │                         │
+                     ▼                         ▼
+              Deployable build            Copy hosts
+                                               │
+                                               ▼
+                                         Bucket 0
+                                               │
+                                           validate
+                                               │
+                                               ▼
+                                           Bucket 1
+                                               │
+                                               ▼
+                                         Target hosts
