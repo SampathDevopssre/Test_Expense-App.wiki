@@ -63,3 +63,11 @@ Does HTTP /health return 200?
         ↓
        L7
 ```
+
+Interview answer
+
+If asked “What is the difference between Layer 4 and Layer 7 load balancing?”:
+
+“Layer 4 load balancing operates at the transport layer and routes TCP or UDP traffic based on network connection information such as protocol and port. AWS NLB is a Layer-4 load balancer. Layer 7 load balancing understands application protocols such as HTTP and HTTPS and can make routing decisions using hostnames, paths, headers and other HTTP information. AWS ALB operates at Layer 7.”
+
+For your DevOps interviews, get L3, L4 and L7 very strong first. Those three will connect directly to what we're building with VPC → routes → Security Groups → EC2 → Nginx → ALB/NLB → application troubleshooting.
