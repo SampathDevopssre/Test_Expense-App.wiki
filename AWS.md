@@ -34,3 +34,32 @@ The OSI model organizes these responsibilities into 7 layers.
 
 <img width="1127" height="613" alt="image" src="https://github.com/user-attachments/assets/f09746e3-0a44-4606-9229-8a51b6516d1b" />
 
+Why do we even need layers?
+
+Because each part of networking has a different responsibility.
+
+Imagine everything was one giant networking mechanism. Troubleshooting would be extremely difficult.
+
+Instead, you can investigate layer by layer.
+
+```
+For example:
+
+"Expense-App isn't working."
+
+Don't randomly restart everything.
+
+Start troubleshooting:
+
+Can I reach the IP?
+        ↓
+       L3
+
+Can I connect to port 8080?
+        ↓
+       L4
+
+Does HTTP /health return 200?
+        ↓
+       L7
+```
