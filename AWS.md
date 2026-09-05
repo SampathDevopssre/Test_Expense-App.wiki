@@ -1,0 +1,36 @@
+“What is an Application Load Balancer?”
+
+```AWS Application Load Balancer is a Layer 7 load balancer designed for HTTP and HTTPS traffic. It distributes incoming requests across healthy targets such as EC2 instances, supports health checks, host-based and path-based routing, TLS termination, and is commonly used to build highly available applications across multiple Availability Zones```
+
+```
+<img width="1126" height="747" alt="image" src="https://github.com/user-attachments/assets/e5e2cbd5-de04-4e45-9301-ec2631e15f3a" />
+```
+
+NLB Interview Answer
+
+```
+“NLB stands for Network Load Balancer. It operates at Layer 4 and distributes TCP, UDP, and TLS traffic across healthy targets such as EC2 instances, IP addresses, or containers. I would choose NLB when the application requires very high-performance network traffic, low latency, static IP addresses, or protocols other than HTTP/HTTPS. Unlike ALB, NLB does not provide Layer-7 features such as path-based or host-based routing.”
+
+If they ask: “When would you use NLB?”
+
+“For a normal HTTP/HTTPS web application, I would generally prefer ALB because it provides Layer-7 routing. I would use NLB for TCP/UDP workloads, static-IP requirements, high connection volumes, or when the application requires Layer-4 load balancing.”
+
+```
+Scenario question
+
+Interviewer: “You have a web application running HTTPS. Would you choose ALB or NLB?”
+
+“I would normally choose ALB because the application uses HTTP/HTTPS and may benefit from Layer-7 capabilities such as host-based routing, path-based routing, TLS termination, and HTTP-aware health checks.”
+
+Interviewer: “What if the application requires a static IP and handles raw TCP traffic?”
+
+“Then I would consider NLB because it operates at Layer 4, supports TCP traffic and provides static IP capabilities.”
+
+Strong one-line answer to memorize
+
+“ALB is my choice for intelligent HTTP/HTTPS Layer-7 routing; NLB is my choice for high-performance Layer-4 TCP/UDP/TLS traffic, especially when static IPs are required.”
+```
+The OSI model organizes these responsibilities into 7 layers.
+
+<img width="1127" height="613" alt="image" src="https://github.com/user-attachments/assets/f09746e3-0a44-4606-9229-8a51b6516d1b" />
+
