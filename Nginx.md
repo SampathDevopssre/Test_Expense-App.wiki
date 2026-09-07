@@ -2,6 +2,9 @@ Nginx is the web server and reverse proxy serving the built React files and forw
 
 several web servers/proxies are common
 
+<img width="1148" height="588" alt="image" src="https://github.com/user-attachments/assets/2999de85-9623-44f4-bb99-00a468bf9539" />
+
+
 ```
 <html>
 <body>
