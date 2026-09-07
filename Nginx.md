@@ -22,6 +22,7 @@ reverse proxy sits in front of one or more backend servers and forwards client r
 
 # **How does proxy_pass work?**
 proxy_pass is an Nginx directive used to forward a client request to a backend server.
+
 proxy_pass is an Nginx directive used in a location block to forward client requests to a backend server. For example, if Nginx receives /api/users, it can forward that request to a Node.js application running on port 3000. This allows Nginx to work as a reverse proxy and provides benefits like security, routing, load balancing, and SSL termination. I also need to be careful about the trailing slash in proxy_pass because it affects how the request URI is rewritten
 
 
