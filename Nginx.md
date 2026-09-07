@@ -7,13 +7,13 @@ several web servers/proxies are common
 
 <img width="1148" height="588" alt="image" src="https://github.com/user-attachments/assets/2999de85-9623-44f4-bb99-00a468bf9539" />
 
-**What is Nginx, and why do you use it?**
+# ## **What is Nginx, and why do you use it?**
 
 Nginx is a high-performance web server and reverse proxy server. It is commonly used to handle incoming HTTP/HTTPS requests and forward them to backend application servers.
 
 In short: Nginx is often the front door of a web application. It handles things like HTTPS, routing, static files, caching, and load balancing, while your application focuses on the actual business logic.
 
-**Web server vs reverse proxy — what's the difference?**
+# **Web server vs reverse proxy — what's the difference?**
 
 A web server directly handles HTTP requests and usually serves static content 
 reverse proxy sits in front of one or more backend servers and forwards client requests to them
