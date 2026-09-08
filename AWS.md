@@ -101,5 +101,7 @@ Don't spend days memorizing every OSI definition. Prioritize:
 12. Troubleshooting with
     curl, nc, dig/nslookup,
     ss, traceroute
-# **AWS WAF** #
+
+# **AWS WAF**
+
 AWS WAF is a Layer-7 web application firewall that helps protect web applications and APIs from malicious HTTP/HTTPS requests. We can associate it with supported AWS resources such as ALB, CloudFront, or API Gateway and configure managed or custom rules to control threats such as common web exploits, malicious IPs, and excessive request rates. WAF complements Security Groups: Security Groups control network-level access, while WAF inspects application-layer web requests
