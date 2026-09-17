@@ -1,4 +1,5 @@
 STEP 0------------Done
+
 AWS Billing Protection
        ↓
 STEP 1 (which regions is best to use for reduce cost )--us-east-1 — N. Virginia (Best for your project) or us-east-2 — Ohio Good alternative.
