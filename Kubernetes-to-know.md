@@ -44,3 +44,55 @@ Backup and disaster recovery
 
 
 <img width="1200" height="800" alt="image" src="https://github.com/user-attachments/assets/8a4e3c96-fc41-476b-a063-0aa4b2074a8b" />
+
+<img width="1110" height="787" alt="image" src="https://github.com/user-attachments/assets/9e0a37f5-d619-478a-8793-228e850e6901" />
+
+
+9. What will you be able to explain in an interview?
+By the end, you should be able to answer questions like:
+
+Developer pushed code. How does it reach EKS?
+
+How do you create AWS infrastructure using Terraform?
+
+What happens if an EKS worker node fails?
+
+How do you deploy a new Docker image without downtime?
+
+How do you roll back an application?
+
+How do you troubleshoot CrashLoopBackOff?
+
+How does ALB communicate with Kubernetes Pods?
+
+How do you scale Pods and worker nodes?
+
+How do you securely access AWS services from Pods?
+
+How do you monitor production applications?
+
+How do you manage secrets?
+
+How do you upgrade an EKS cluster safely?
+
+If you can implement the project and explain these scenarios, you'll have a strong foundation for a DevOps / AWS EKS Engineer role.
+
+<html>
+<body>
+<!--StartFragment--><h1 data-d-component="title" class="x1ghz6dp x1717udv x1wty727 x4gjf66 xce2ely xvmwfg3 x1lziwak x15472z4 x1603h9y xladpa3 x1lliihq x1s688f x14rh7hd" style="box-sizing: border-box; overflow-wrap: break-word; text-wrap: balance; border: 0px; margin: 24px 0px 0px; padding: 0px; display: block; font-size: 1.25rem; font-weight: 600; letter-spacing: normal; line-height: 1.75rem; margin-inline-start: 0px; color: rgb(13, 13, 13); --d-auto-block-spacing: calc(.25rem * 6); --d-auto-inline-spacing: 0px; font-family: -apple-system-body, ui-sans-serif, -apple-system, system-ui, &quot;Segoe UI&quot;, Helvetica, &quot;Apple Color Emoji&quot;, Arial, sans-serif, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space-collapse: preserve-breaks; background-color: rgb(252, 252, 252); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; --x-color: light-dark(rgba(13, 13, 13, 1), rgba(255, 255, 255, 1));"><span data-d-streaming-word="" style="box-sizing: border-box;">10.</span> <span data-d-streaming-word="" style="box-sizing: border-box;">My</span> <span data-d-streaming-word="" style="box-sizing: border-box;">suggested</span> <span data-d-streaming-word="" style="box-sizing: border-box;">learning</span> <span data-d-streaming-word="" style="box-sizing: border-box;">priority</span></h1><p data-d-component="text" class="x1ghz6dp x1717udv x1wty727 x1pd3egz x4gjf66 x1kw3rcc x104jwf5 x1lziwak x15472z4 x1qlqyl8 x15bjb6t x1lliihq x14rh7hd" style="box-sizing: border-box; overflow-wrap: break-word; text-wrap: pretty; border: 0px; margin: 8px 0px 0px; padding: 0px; display: block; font-size: 16px; font-weight: 400; letter-spacing: normal; line-height: inherit; margin-inline-start: 0px; color: rgb(13, 13, 13); --d-auto-block-spacing: calc(.25rem * 2); --d-auto-inline-spacing: 0px; font-family: -apple-system-body, ui-sans-serif, -apple-system, system-ui, &quot;Segoe UI&quot;, Helvetica, &quot;Apple Color Emoji&quot;, Arial, sans-serif, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space-collapse: preserve-breaks; background-color: rgb(252, 252, 252); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; --x-color: light-dark(rgba(13, 13, 13, 1), rgba(255, 255, 255, 1));"><span data-d-streaming-word="" style="box-sizing: border-box;">Don't</span> <span data-d-streaming-word="" style="box-sizing: border-box;">try</span> <span data-d-streaming-word="" style="box-sizing: border-box;">to</span> <span data-d-streaming-word="" style="box-sizing: border-box;">learn</span> <span data-d-streaming-word="" style="box-sizing: border-box;">25</span> <span data-d-streaming-word="" style="box-sizing: border-box;">tools</span> <span data-d-streaming-word="" style="box-sizing: border-box;">simultaneously.</span></p><div data-d-component="table" data-d-column-sizing="auto" class="x1n2onr6 xeuugli x1wwbdsi x86bw1a x15472z4 xh2e21b x2mi6eg x1ubmpb8 x1ti9e28 xprs71m x78zum5 xdt5ytf xkh2ocl x14atkfc x2lwn1j x17fv8vw xcbzxhq" style="box-sizing: border-box; align-self: stretch; display: flex; flex-direction: column; position: relative; margin-inline: 0px; min-height: 0px; min-width: 0px; margin-top: 16px; width: auto; --d-auto-block-spacing: calc(.25rem * 4); --d-auto-inline-spacing: 0px; --table-inline-content-end: 0px; --table-inline-gutter-end: calc((100cqw - min(calc(100cqw - 2 * 0px),100cqw)) / 2); --table-inline-gutter-start: calc((100cqw - min(calc(100cqw - 2 * 0px),100cqw)) / 2); --table-thread-content-width: min(calc(100cqw - 2 * 0px),100cqw); --table-thread-gutter: calc((100cqw - min(calc(100cqw - 2 * 0px),100cqw)) / 2); color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, system-ui, &quot;Segoe UI&quot;, Helvetica, &quot;Apple Color Emoji&quot;, Arial, sans-serif, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: pre-line; background-color: rgb(252, 252, 252); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div data-d-table-viewport="" class="xeuugli xw2csxc xukzxh x72dpaj xtr5ky9 x1a18a8o x1597r2g" style="box-sizing: border-box; padding-inline: 0px; scroll-padding-inline: 0px; scrollbar-width: thin; min-width: 0px; overflow-x: auto;">
+Priority | What to focus on
+-- | --
+1 | Linux, Git, Docker
+2 | AWS fundamentals and networking
+3 | Terraform
+4 | Kubernetes fundamentals
+5 | AWS EKS
+6 | Jenkins CI/CD
+7 | Helm and Argo CD
+8 | Prometheus, Grafana, CloudWatch
+9 | Security, troubleshooting and production operations
+
+</div></div><!--EndFragment-->
+</body>
+</html>
+
