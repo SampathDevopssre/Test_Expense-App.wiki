@@ -96,3 +96,49 @@ Priority | What to focus on
 </body>
 </html>
 
+What should you master?
+
+AWS networking – VPC, subnet, route tables, NAT, IGW.
+
+IAM – users, roles, policies, trust relationships.
+
+EC2 – AMI, EBS, Auto Scaling Groups.
+
+Load Balancers – ALB, NLB, target groups.
+
+EKS architecture.
+
+Terraform – providers, resources, variables, outputs, modules.
+
+Terraform state – remote backend, locking, drift detection.
+
+Infrastructure lifecycle – plan, apply, update, destroy.
+
+AWS security – KMS, Secrets Manager, security groups.
+
+============
+Don't try to learn 25 tools simultaneously.
+
+Priority
+
+What to focus on
+
+1 Linux, Git, Docker
+
+2 AWS fundamentals and networking
+
+3 Terraform
+
+4 Kubernetes fundamentals
+
+5 AWS EKS
+
+6 Jenkins CI/CD
+
+7 Helm and Argo CD
+
+8 Prometheus, Grafana, CloudWatch
+
+9 Security, troubleshooting and production operations
+
+One final important point: You don't need to become an expert in every tool. You need to understand the complete system, become hands-on with its core components, and know how to troubleshoot when something breaks.
