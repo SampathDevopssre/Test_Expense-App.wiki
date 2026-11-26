@@ -159,3 +159,90 @@ Phase | Focus | Duration
 </div><br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
 </html>
+
+Topics to master
+
+VPC architecture and CIDR planning.
+
+Public and private subnets across multiple Availability Zones.
+
+Internet Gateway, NAT Gateway, and VPC endpoints.
+
+Route tables, NACLs, and Security Groups.
+
+IAM roles, policies, and trust relationships.
+
+EC2, EBS, ALB, Route 53, and ACM.
+
+AWS CLI and CloudWatch basics.
+
+Topics to master
+
+Terraform providers, resources, data sources.
+
+Variables, outputs, locals, and expressions.
+
+Modules and reusable infrastructure.
+
+Remote state using S3 and state locking.
+
+State management and import.
+
+terraform plan, apply, destroy.
+
+for_each, count, dynamic blocks.
+
+Workspaces and environment separation.
+
+Terraform testing, validation, and security scanning.
+
+Phase 7 — Scaling, performance, and high availability
+Week 10
+Learn these concepts:
+
+Horizontal Pod Autoscaler (HPA).
+
+Vertical Pod Autoscaler (VPA).
+
+Cluster Autoscaler.
+
+Karpenter.
+
+Cluster capacity planning.
+
+Pod topology spread constraints.
+
+Pod disruption budgets.
+
+Multi-AZ workloads.
+
+Spot Instances.
+
+Resource requests and limits.
+
+Load testing and performance tuning.
+
+Hands-on project
+
+Simulate application traffic and observe how your EKS environment responds.
+
+Tasks:
+
+Deploy an application with multiple replicas.
+
+Configure HPA.
+
+Install and configure Karpenter.
+
+Generate application load.
+
+Observe pod scaling.
+
+Observe node provisioning.
+
+Simulate node failure.
+
+Verify workload rescheduling.
+
+Test application availability during rolling updates.
+
