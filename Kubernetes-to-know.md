@@ -142,3 +142,20 @@ What to focus on
 9 Security, troubleshooting and production operations
 
 One final important point: You don't need to become an expert in every tool. You need to understand the complete system, become hands-on with its core components, and know how to troubleshoot when something breaks.
+<html>
+<body>
+<!--StartFragment--><div data-d-table-viewport="" class="xeuugli xw2csxc xukzxh x72dpaj xtr5ky9 x1a18a8o x1597r2g" style="box-sizing: border-box; padding-inline: 0px; scroll-padding-inline: 0px; scrollbar-width: thin; min-width: 0px; overflow-x: auto; color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, system-ui, &quot;Segoe UI&quot;, Helvetica, &quot;Apple Color Emoji&quot;, Arial, sans-serif, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: pre-line; background-color: rgb(252, 252, 252); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
+Phase | Focus | Duration
+-- | -- | --
+1 | AWS infrastructure and networking | Week 1
+2 | Terraform and infrastructure automation | Weeks 2–3
+3 | Kubernetes and EKS architecture | Weeks 4–5
+4 | CI/CD and GitOps | Weeks 6–7
+5 | Monitoring and logging | Week 8
+6 | Security and compliance | Week 9
+7 | Scaling and reliability | Week 10
+8 | Troubleshooting and disaster recovery | Weeks 11–12
+
+</div><br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
