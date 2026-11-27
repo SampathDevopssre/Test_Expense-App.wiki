@@ -246,3 +246,7 @@ Verify workload rescheduling.
 
 Test application availability during rolling updates.
 
+
+Prepare my complete senior-level interview course with these details: Experience: 8–10 years. Target role: DevOps Engineer. Preparation depth: Detailed explanations with real-time scenarios. Technology focus: AWS EKS + Kubernetes. Start with Module 1, detailed explanations, architecture diagrams, practical commands, interview questions with answers, and production scenarios.
+
+
