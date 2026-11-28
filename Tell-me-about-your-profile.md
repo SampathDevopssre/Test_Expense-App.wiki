@@ -37,7 +37,10 @@ I started my career in infrastructure and production support, working with Linux
 Currently, at SAP , I'm supporting cloud-native applications across AWS and GCP, working on Kubernetes, Terraform, Jenkins CI/CD, Ansible, monitoring, logging, and DevSecOps.
 My core strength is combining cloud infrastructure, automation tools, Kubernetes, CI/CD.
 
+==================================
 
+<img width="951" height="837" alt="image" src="https://github.com/user-attachments/assets/cbb6e803-bcf0-4d99-ae31-fdabb4b3e96d" />
+========================================================================
 <html>
 <body>
 <!--StartFragment--><p><span>Based on your SAP project, Intuit experience, and the skills in your resume:</span></p><div><div>
