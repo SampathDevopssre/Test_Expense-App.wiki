@@ -37,5 +37,28 @@ I started my career in infrastructure and production support, working with Linux
 Currently, at SAP , I'm supporting cloud-native applications across AWS and GCP, working on Kubernetes, Terraform, Jenkins CI/CD, Ansible, monitoring, logging, and DevSecOps.
 My core strength is combining cloud infrastructure, automation tools, Kubernetes, CI/CD.
 
-<img width="800" height="1348" alt="image" src="https://github.com/user-attachments/assets/7c68cbe4-6a3e-4d5b-b65b-3792186b3e9f" />
+
+<html>
+<body>
+<!--StartFragment--><p><span>Based on your SAP project, Intuit experience, and the skills in your resume:</span></p><div><div>
+Technology / area | What you should know | What you need to master
+-- | -- | --
+Linux | Processes, memory, CPU, disk, permissions, services | Production troubleshooting, networking, performance analysis
+AWS | EC2, EKS, VPC, IAM, S3, RDS, ALB, Route 53 | Design highly available architecture, security, scaling, DR
+Kubernetes | Pods, Deployments, Services, ConfigMaps, Secrets | Networking, scheduling, probes, storage, autoscaling, cluster troubleshooting
+Docker | Images, containers, volumes, networks | Multi-stage builds, image optimization, security, debugging
+Terraform | Providers, resources, variables, outputs, state | Modules, remote state, locking, imports, drift, workspaces, reusable infrastructure
+Jenkins | Jobs, pipelines, agents, stages, credentials | Shared libraries, pipeline architecture, failure analysis, deployment strategies
+Git / GitOps | Branching, PRs, merge, Git workflows | Argo CD, sync, drift detection, rollback, promotion across environments
+Ansible | Inventory, playbooks, roles | Idempotency, AWX/Tower, reusable automation, error handling
+Monitoring | Grafana, Splunk, OpenSearch, dashboards | Prometheus, alert design, metrics, logs, traces, SLI/SLO
+Scripting | Bash fundamentals, Python basics | Python automation, API integration, exception handling, JSON/YAML, reusable scripts
+DevSecOps | SonarQube, CodeQL, Mend, Checkmarx, Grype | Pipeline security gates, secrets, image scanning, RBAC, vulnerability remediation
+Networking | DNS, TCP/IP, ports, load balancers | TLS, routing, NAT, firewalls, ingress, VPC connectivity, packet troubleshooting
+SRE | Incidents, on-call, monitoring, RCA | SLIs, SLOs, error budgets, capacity planning, availability and resilience
+Architecture | Microservices and deployment flow | End-to-end production design, HA, failure handling, DR, scalability and cost
+
+</div></div><!--EndFragment-->
+</body>
+</html>
 
