@@ -1,6 +1,6 @@
 Good morning, and thank you for the opportunity.
 
-I'm Sampath Kumar. Currently, I'm working with the SAP client as part of the DevOps and SRE team, supporting a B2B and B2C commerce platform.
+I'm Sampath Kumar. Currently, I'm working with the SAP client as part of the DevOps Engineer, supporting a B2B and B2C commerce platform.
 
 The platform supports business clients and end users through multiple applications, with workloads running across AWS and GCP environments.
 
